@@ -5,6 +5,7 @@ Create, refresh or remove the soft links that put this repo's tools on PATH:
   launch-qgc           -> qgc4-launch-with-logs/launch-qgc.sh
   close-qgc            -> close-qgc/close-qgc.sh
   format-md-table      -> md-table-aligner/format-md-table.sh
+  open-something       -> open-something/open-something.sh
   build-qgc            -> qgc4-builder/build-linux.sh
   run-qgc-apk          -> run-qgc-apk/run-qgc-apk.sh
   run-apk-on-avd       -> run-apk-on-avd/run-apk-on-avd.sh

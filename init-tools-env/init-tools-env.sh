@@ -40,6 +40,7 @@ launch-qgc:qgc4-launch-with-logs/launch-qgc.sh
 run-qgc5:qgc5-run-with-logs/run-qgc5.sh
 close-qgc:close-qgc/close-qgc.sh
 format-md-table:md-table-aligner/format-md-table.sh
+open-something:open-something/open-something.sh
 build-qgc:qgc4-builder/build-linux.sh
 build-qgc5:qgc5-builder/build-qgc5.sh
 launch-px4-sitl:launch-px4-sitl/launch-px4-sitl.sh

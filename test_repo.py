@@ -39,7 +39,8 @@ USAGE_TRIGGERS = {  # .sh basename -> (argv, expected exit code) for its usage s
 # Linux/macOS only; soft links, bash+adb helpers or Ubuntu-only installers
 NO_WINDOWS_ENTRY = {"deploy-qgc-apk", "init-tools-env", "install-adb",
                     "install-qgc-apk-via-usb", "launch-px4-sitl",
-                    "launch-realsense-viewer"}
+                    "launch-realsense-viewer",
+                    "open-something", "set-md-default-browser"}
 
 
 def rel(path):

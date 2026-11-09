@@ -29,6 +29,8 @@ USAGE_TRIGGERS = {  # .sh basename -> (argv, expected exit code) for its usage s
     "set-window-state.sh": (["--help"], 0),
     "set-qgc-window-state.sh": (["--help"], 0),
     "serve-video-rtsp.sh": (["--help"], 0),
+    "push-video-rtmp.sh": (["--help"], 0),
+    "push-screen-rtmp.sh": (["--help"], 0),
     "check-mediamtx.sh": (["--help"], 0),
     "run-qgc-apk.sh": (["--help"], 0),
     "run-apk-on-avd.sh": (["--help"], 0),
@@ -39,7 +41,7 @@ USAGE_TRIGGERS = {  # .sh basename -> (argv, expected exit code) for its usage s
 # Linux/macOS only; soft links, bash+adb helpers or Ubuntu-only installers
 NO_WINDOWS_ENTRY = {"deploy-qgc-apk", "init-tools-env", "install-adb",
                     "install-qgc-apk-via-usb", "launch-px4-sitl",
-                    "launch-realsense-viewer",
+                    "launch-realsense-viewer", "push-screen-rtmp",
                     "open-something", "set-md-default-browser"}
 
 

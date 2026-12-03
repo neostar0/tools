@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -e
+
+args=()
+for arg; do
+  arg="${arg%$'\r'}"
+  [[ $arg == -needed-libs ]] && arg=--needed-libs
+  args+=("$arg")
+done
+
+exec "$(cd -- "$(dirname -- "$0")" && pwd)/llvm-readobj.orig" "${args[@]}"
+
